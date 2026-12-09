@@ -1,20 +1,20 @@
 {
-  "name": "micloud",
-  "package": "micloud",
-  "version": "1.0.0",
-  "title": "مكتبة micloud — مكتبة micloud للغة APL للغة APL",
-  "description": "مكتبة micloud للغة APL. كلمات عربية للغة APL تلف حزمة micloud.",
-  "entry": "micloud_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "micloud"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "micloud"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-micloud"
+ "name": "micloud",
+ "package": "micloud",
+ "version": "1.0.0",
+ "title": "مكتبة micloud للغة APL",
+ "description": "مكتبة micloud للغة APL. كلمات عربية للغة APL تلف حزمة micloud.",
+ "entry": "micloud_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "micloud"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "micloud"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-micloud"
 }
