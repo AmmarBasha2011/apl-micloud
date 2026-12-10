@@ -3,7 +3,7 @@
  "package": "micloud",
  "version": "1.0.0",
  "title": "مكتبة micloud للغة APL",
- "description": "مكتبة micloud للغة APL. كلمات عربية للغة APL تلف حزمة micloud.",
+ "description": "التعامل مع سحابة شاومي بأسماء عربية: الأجهزة ورموز الوصول.",
  "entry": "micloud_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
